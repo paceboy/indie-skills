@@ -1,0 +1,58 @@
+{
+  "contract_version": "1.0",
+  "source_id": "example-eldercare-directory",
+  "example_only": true,
+  "record_rules": {
+    "id_path": "source_id",
+    "fields": {
+      "source_id": {
+        "type": "string",
+        "required": true,
+        "nullable": false,
+        "nonempty": true
+      },
+      "name": {
+        "type": "string",
+        "required": true,
+        "nullable": false,
+        "nonempty": true
+      },
+      "bed_count": {
+        "type": "integer",
+        "required": true,
+        "nullable": true,
+        "minimum": 0
+      },
+      "monthly_fee_cny": {
+        "type": "number",
+        "required": false,
+        "nullable": true,
+        "minimum": 0
+      },
+      "status": {
+        "type": "string",
+        "required": true,
+        "nullable": false,
+        "enum": ["公开登记", "暂停服务"]
+      }
+    }
+  },
+  "quality_rules": {
+    "min_records": 2,
+    "max_invalid_rate": 0.05,
+    "max_duplicate_rate": 0.0,
+    "critical_fields": ["name", "status"],
+    "max_missing_rates": {
+      "name": 0.0,
+      "status": 0.0
+    },
+    "max_null_rates": {
+      "name": 0.0,
+      "status": 0.0
+    },
+    "max_empty_string_rates": {
+      "name": 0.0,
+      "status": 0.0
+    }
+  }
+}

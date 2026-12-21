@@ -10,6 +10,7 @@
 | --- | --- | --- |
 | [site-analytics](skills/site-analytics/SKILL.md) | 为独立站与 SaaS 接入、检查或排查 Google Analytics 4、Google Tag Manager、Google Search Console 和 Microsoft Clarity；严格区分代码配置、浏览器请求与平台后台确认，排查漏报和重复计数。 | Skill：[SKILL.md](skills/site-analytics/SKILL.md)<br>参考：[一指望月文章](https://mp.weixin.qq.com/s/0pgQNC4ezaLQZxgKJle3mg) |
 | [backlink-discovery](skills/backlink-discovery/SKILL.md) | 按产品关键词与行业词自动挖掘海外独立站外链机会（免费导航目录、开放评论博客、客座投稿），结合 DR 与流量过滤打分去重，管理浏览器提交流程与每日定量提交，输出标准化 CSV 状态报告。 | Skill：[SKILL.md](skills/backlink-discovery/SKILL.md)<br>代码：[discover_backlinks_combined.py](skills/backlink-discovery/scripts/discover_backlinks_combined.py)<br>参考：[Global Indie Hub 文章](https://www.globalindiehub.com/skills/backlinks/) |
+| [source-data-pipeline](skills/source-data-pipeline/SKILL.md) | 面向信源平台的数据来源审计、逐站采集可行性分析、403/登录等阻断记录、增量抓取与断点恢复、实体关联、字段清洗和 AI 可读 JSONL 交付；以用户审计和来源许可为前置条件。 | Skill：[SKILL.md](skills/source-data-pipeline/SKILL.md)<br>校验器：[validate_dataset.py](skills/source-data-pipeline/scripts/validate_dataset.py)<br>参考：[source-ranking-review.md](skills/source-data-pipeline/references/source-ranking-review.md) |
 
 ### `backlink-discovery`：Skill 与 Python 代码分工
 
